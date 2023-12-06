@@ -12,7 +12,7 @@ Include metadata first:
 
 In the case of these details being stored elswhere attach the links and resources(possibly dynamic links) in the readme.
 
-README content and metadata can be in this order:
+README content can be in this order:
 * Signature: Name, date created
 * Downloaded on [date] by [name surname & email] from [paste the download link]
 * Restrictions: if there are any restrictions mention it at the top with capital letters and include correspondence email to the data owner. e.g. ---RESTRICTIONS OF USE---
