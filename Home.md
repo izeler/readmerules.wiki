@@ -19,11 +19,14 @@ README content and metadata can be in this order:
 * Resource: article identifier, website link, abstract of the article, correspondance
 * Sample size, covariates/features of the dataset
 * In the case of data collection by the person who created this readme: include structural metadata, or refer to a link where you have all the project documentation.
-
+* Always note the samples that were taken out of the dataset with date, initials of whoever has performed it.
+* 
 
 ## Data analysis readme rules
+* Overview of the steps taken in chronological order, possibly with script names. Creating scripts with numerically ordered prefixes (0_,1_,2_ etc.) already helps understanding this.
 * Create symbolic links to the original data and softwares needed for the analysis. 
 * Log every change/creation of new files: filenames of the files that were created in the folder. If the code with which you created files are not in a script or a pipeline(for example if executed interactively) document the command in the readme.
+* If it is a common data analysis folder, comment with your initials
 * Possible passwords for zipped/encrypted folders 
 * If you ever delete data, mention with the reason(may not be necessary for troubleshooting intermediate data)
 * Do not change the date, copy or move data with -p argument the keep the original date.
