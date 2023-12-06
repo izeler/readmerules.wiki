@@ -10,7 +10,7 @@ Include metadata first:
 * Descriptive or citation metadata are data about a dataset or resource that allow people to discover and identify it; for example, authors, title, abstract, keywords, persistent identifier, related publications, etc. 
 * Structural metadata can be collection method, sampling procedure, sample size, categories, variables, etc. Structural metadata have to be gathered by the researchers according to best practice in their research community and will be published together with the data. Descriptive and structural metadata should be added continuously throughout the project.
 
-In the case of data collection the elaborated documentation may be stored elsewhere, or in a workflow management software. In this case, attaching links and resources in the readme to the elaborate documentation should be considered. 
+In the case of these details being stored elswhere attach the links and resources(possibly dynamic links) in the readme.
 
 README content and metadata can be in this order:
 * Signature: Name, date created
